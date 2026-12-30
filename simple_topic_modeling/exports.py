@@ -270,7 +270,7 @@ def figure_files(result: TopicModelResult, include_text: bool = False) -> dict[s
     # The default transformer writes the data into the page, so the file needs no server. A
     # long text gives a position chart above the default limit of 5,000 rows. Altair types
     # `PluginEnabler.__exit__` without `None`, so ty rejects a valid `with`.
-    with alt.data_transformers.enable("default", max_rows=None):  # ty: ignore[invalid-context-manager]
+    with alt.data_transformers.enable("default", max_rows=None):
         files = {
             name: chart.to_html(json_kwds={"cls": _ScriptSafeEncoder}).encode("utf-8")
             for name, chart in charts.items()

@@ -32,11 +32,11 @@ Repository = "https://github.com/maehr/simple-topic-modeling"
 [dependency-groups]
 dev = [
     "marimo==0.25.1",
-    "prek>=0.5.3",
-    "pytest>=9.1.1",
+    "prek>=0.6.2",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.16.8",
-    "ty==0.0.84",
+    "ruff>=0.17.8",
+    "ty==1.5.0",
 ]
 
 [build-system]
@@ -72,7 +72,7 @@ include = ["simple_topic_modeling", "tests"]
 include = ["simple_topic_modeling/plots.py"]
 
 [tool.ty.overrides.rules]
-unresolved-attribute = "ignore"
+missing-attribute = "ignore"
 
 [tool.pytest.ini_options]
 testpaths = ["simple_topic_modeling", "tests"]

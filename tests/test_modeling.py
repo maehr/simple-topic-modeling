@@ -14,7 +14,7 @@ from simple_topic_modeling.modeling import build_vectorizer, fit_topic_model, ve
 def test_nmf_uses_tfidf_with_sublinear_scaling():
     vectorizer = build_vectorizer(AppConfig())
     assert type(vectorizer).__name__ == "TfidfVectorizer"
-    assert vectorizer.sublinear_tf is True  # ty: ignore[unresolved-attribute]
+    assert vectorizer.sublinear_tf is True  # ty: ignore[missing-attribute]
     assert vectorizer.lowercase is False
 
 

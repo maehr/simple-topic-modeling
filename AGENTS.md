@@ -238,7 +238,7 @@ text, so they left copyright in 1985. `NOTICE` holds the reasoning.
 ### The type checker cannot follow Altair
 
 Altair builds each `mark_*` method at runtime, so `ty` cannot infer that the method returns a chart.
-`pyproject.toml` turns `unresolved-attribute` off for `simple_topic_modeling/plots.py` only. Keep the rule
+`pyproject.toml` turns `missing-attribute` off for `simple_topic_modeling/plots.py` only. Keep the rule
 on for every other file.
 
 ### Read the version from the package metadata

@@ -80,3 +80,6 @@ jobs:
         uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
         with:
           comment-summary-in-pr: on-failure
+          # pillow ImageMath crash (CVE-2026-137940). No release fixes it, and neither the app
+          # nor wordcloud uses ImageMath. Remove this line when pillow ships a fix.
+          allow-ghsas: GHSA-rr9w-vmjp-9cg9

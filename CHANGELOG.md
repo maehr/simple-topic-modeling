@@ -50,6 +50,7 @@ further work.
 - Refresh the lockfile for marimo 0.25 (#51)
 - Delete PLAN.md (#58)
 - Update dependencies and actions, fix known vulnerabilities
+- Allow the pillow ImageMath advisory in the dependency review
 
 ### Changed
 
@@ -60,6 +61,7 @@ further work.
 - Expand the README and record the project decisions
 - Record the move to the remote and the version 1 retirement
 - Write the changelog for version 2.0.0
+- Update the changelog
 
 ### Fixed
 
